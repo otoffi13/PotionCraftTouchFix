@@ -1,0 +1,7 @@
+C:\Users\grosz\Downloads\PotionCraftTouchFix_src\PotionCraftTouchFix\bin\PotionCraftTouchFix.dll
+C:\Users\grosz\Downloads\PotionCraftTouchFix_src\PotionCraftTouchFix\obj\Release\PotionCraftTouchFix.csproj.AssemblyReference.cache
+C:\Users\grosz\Downloads\PotionCraftTouchFix_src\PotionCraftTouchFix\obj\Release\PotionCraftTouchFix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\grosz\Downloads\PotionCraftTouchFix_src\PotionCraftTouchFix\obj\Release\PotionCraftTouchFix.AssemblyInfoInputs.cache
+C:\Users\grosz\Downloads\PotionCraftTouchFix_src\PotionCraftTouchFix\obj\Release\PotionCraftTouchFix.AssemblyInfo.cs
+C:\Users\grosz\Downloads\PotionCraftTouchFix_src\PotionCraftTouchFix\obj\Release\PotionCraftTouchFix.csproj.CoreCompileInputs.cache
+C:\Users\grosz\Downloads\PotionCraftTouchFix_src\PotionCraftTouchFix\obj\Release\PotionCraftTouchFix.dll

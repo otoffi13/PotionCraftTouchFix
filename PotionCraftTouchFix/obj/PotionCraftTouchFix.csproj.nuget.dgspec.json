@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\grosz\\Downloads\\PotionCraftTouchFix_src\\PotionCraftTouchFix\\PotionCraftTouchFix.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\grosz\\Downloads\\PotionCraftTouchFix_src\\PotionCraftTouchFix\\PotionCraftTouchFix.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\grosz\\Downloads\\PotionCraftTouchFix_src\\PotionCraftTouchFix\\PotionCraftTouchFix.csproj",
+        "projectName": "PotionCraftTouchFix",
+        "projectPath": "C:\\Users\\grosz\\Downloads\\PotionCraftTouchFix_src\\PotionCraftTouchFix\\PotionCraftTouchFix.csproj",
+        "packagesPath": "C:\\Users\\grosz\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\grosz\\Downloads\\PotionCraftTouchFix_src\\PotionCraftTouchFix\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\grosz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "targetAlias": "net472",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net472": {
+          "targetAlias": "net472",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.428\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
